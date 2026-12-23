@@ -180,6 +180,7 @@ When you're stuck, it's super helpful to see what others are doing.
 - [Mailing Lists](https://guix.gnu.org/contact/) - Official Guix mailing lists, plus IRC on Libera: `#guix`, `#info-guix`, `#guixcn`, `#nonguix`.
 - [#guix:matrix.org](https://matrix.to/#/%23guix:matrix.org) - Matrix room.
 - [r/GUIX](https://www.reddit.com/r/GUIX) - Subreddit.
+- [System Crafters Forum](https://forum.systemcrafters.net/) - Guix, Emacs and programming, with a dedicated [Guix category](https://forum.systemcrafters.net/c/guix).
 - [gnu_guix_en](https://t.me/gnu_guix_en) - Telegram group, also in [Russian](https://t.me/gnu_guix_ru), [Portuguese](https://t.me/gnu_guix_br) and [Chinese](https://t.me/guixcn).
 
 ## Guix on Other Distros
