@@ -98,6 +98,7 @@
 - [guix-discord](https://github.com/jack-faller/guix-discord) - Discord, and some Discord related packages.
 - [aagl-guix](https://codeberg.org/ch4og/aagl-guix) - Run an-anime-team launchers on Guix.
 - [Jasmine](https://codeberg.org/SameExpert/guix-jasmine) - Application and desktop themes.
+- [guix-systole](https://github.com/SystoleOS/guix-systole) - Medical image computing: 3D Slicer, VTK, ITK and related tools.
 
 ### Package Indexes
 
