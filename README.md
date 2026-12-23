@@ -166,6 +166,7 @@ When you're stuck, it's super helpful to see what others are doing.
 - [berkeley/guix-config](https://codeberg.org/berkeley/guix-config) - Hardened, minimal system and home configuration with XMonad, River and Sway desktops.
 - [fishinthecalculator/guix-deployments](https://codeberg.org/fishinthecalculator/guix-deployments) - Opinionated operating-system definitions, distributed as a signed channel.
 - [aartaka/guix-config](https://github.com/aartaka/guix-config) - System configuration and a large development manifest.
+- [guix-aggregator](https://github.com/aemogie/guix-aggregator) - Many people's Guix dotfiles in one repository, updated daily and searchable on GitHub.
 
 ## Misc
 
