@@ -18,6 +18,7 @@ Entries with no updates for 3+ years, or archived. Likely unmaintained, but ofte
 
 ## Config Examples
 
+- [tyreunom/system-configuration](https://framagit.org/tyreunom/system-configuration) - Personal system configuration.
 - [alezost/guix-config](https://github.com/alezost/guix-config) - System configuration with custom packages and services, usable as a channel.
 - [dustinlyons/guix-config](https://github.com/dustinlyons/guix-config) - Literate Org configuration; the author moved to Nix in 2021.
 - [jjba23/sss](https://codeberg.org/jjba23/sss) - Lisp-machine-style system configured entirely in Scheme and Emacs Lisp; archived.

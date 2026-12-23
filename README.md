@@ -140,7 +140,6 @@ Want to run your own substitute server? Check out [Cuirass](https://guix.gnu.org
 
 When you're stuck, it's super helpful to see what others are doing.
 
-- [tyreunom/system-configuration](https://framagit.org/tyreunom/system-configuration) - Personal system configuration.
 - [aurtzy/guix-config](https://github.com/aurtzy/guix-config) - System and home configuration modularized with "mods", an extension to Guix records.
 - [hiecaq/guix-config](https://github.com/hiecaq/guix-config) - Literate Org configuration covering system, home and channels.
 - [podiki/dot.me](https://github.com/podiki/dot.me/tree/master/guix/.config/guix) - Guix configuration in literate dotfiles, tangled from Org and linked with GNU Stow.
