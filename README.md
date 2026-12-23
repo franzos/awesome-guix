@@ -193,6 +193,7 @@ When you're stuck, it's super helpful to see what others are doing.
 - [Ubuntu](https://packages.ubuntu.com/search?keywords=guix) - Guix in the Ubuntu archive.
 - [Fedora](https://copr.fedorainfracloud.org/coprs/lantw44/guix/) - Guix via Copr.
 - [Alpine](https://pkgs.alpinelinux.org/packages?name=guix&branch=edge&arch=) - Guix in Alpine edge.
+- [Gentoo](https://github.com/trofi/nix-guix-gentoo) - Guix via the nix-guix overlay.
 
 ## Related Lists
 
