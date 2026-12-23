@@ -133,6 +133,7 @@ Substitutes (aka pre-built software) come from here:
 - [substitutes.guix.gofranz.com](https://substitutes.guix.gofranz.com/) - Substitutes for the PantherX channel.
 - [guix.tobias.gr](https://guix.tobias.gr/substitutes/) - Third-party substitute server.
 - [guix.bordeaux.inria.fr](https://guix.bordeaux.inria.fr/) - Substitutes for the guix-hpc, guix-science and guix-past channels.
+- [ci.guix.moe](https://ci.guix.moe/) - Build farm for community channels, with [regional mirrors](https://ultrarare.space/en/posts/guix-build-farm/).
 - [cuirass.genenetwork.org](https://cuirass.genenetwork.org/) - GeneNetwork build farm ([public key](https://git.genenetwork.org/guix-north-america/about/)).
 
 Love the quote, from the last one; though it seems Firefox has fallen into this category too.
