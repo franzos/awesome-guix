@@ -39,6 +39,7 @@
 - [YouTube: How to Install GNU Guix System (2027 Edition)](https://www.youtube.com/watch?v=3mbCH7sBLeI) - Installation walkthrough.
 - [Shell Examples](https://codeberg.org/nutcase/guix-shell-examples) - Run software that's not available on Guix.
 - [Build React Native Android Apps on Guix](https://gofranz.com/blog/react-native-android-on-guix-without-docker/) - Android builds without Docker.
+- [Futurile's Guix Series](https://www.futurile.net/resources/guix/) - Step-by-step posts on profiles, manifests, packaging and Guile.
 
 ## Tools
 
