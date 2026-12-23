@@ -43,6 +43,7 @@
 - [Build React Native Android Apps on Guix](https://gofranz.com/blog/react-native-android-on-guix-without-docker/) - Android builds without Docker.
 - [Futurile's Guix Series](https://www.futurile.net/resources/guix/) - Step-by-step posts on profiles, manifests, packaging and Guile.
 - [FOSDEM 2026: Declarative and Minimalistic Computing](https://archive.fosdem.org/2026/schedule/track/declarative-and-minimalistic-computing/) - Developer room with talks on Guix and Guile.
+- [The Perfect Linux Setup: Guix on a Framework Laptop](https://gofranz.com/blog/the-perfect-linux-setup-guix-framework/) - Fingerprint login, YubiKey sudo and automatic theme switching.
 
 ## Tools
 
