@@ -52,6 +52,7 @@
 - [emacs-guix](https://codeberg.org/guix/emacs-guix) - Emacs interface for packages, profiles and generations.
 - [guix-forge](https://guix-forge.systemreboot.net/) - Guix service for running a complete software forge, assembled from separate server programs.
 - [Swineherd](https://github.com/BIMSBbioinfo/swineherd) - Shepherd extension that runs Guix System containers as services.
+- [Hello, Guix](https://github.com/hello-guix/hello-guix) - Installs Guix System alongside macOS on Apple Silicon Macs.
 
 ## Channels
 
