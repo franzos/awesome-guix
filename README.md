@@ -29,7 +29,6 @@
 
 ### Articles and Videos
 
-- [pjotrp/guix-notes](https://gitlab.com/pjotrp/guix-notes) - Notes on using and packaging with Guix.
 - [The Guile Hacker Handbook](https://jeko.frama.io/) - Learning Guile by building things.
 - [5 Reasons to Try GNU Guix in 2022](https://systemcrafters.net/craft-your-system-with-guix/5-reasons-to-try-guix/) - The case for Guix, by System Crafters.
 - [Installing the GNU Guix Package Manager](https://systemcrafters.net/craft-your-system-with-guix/installing-the-package-manager/) - On Debian, Arch, Fedora and others.

@@ -2,6 +2,10 @@
 
 Entries with no updates for 3+ years, or archived. Likely unmaintained, but often still useful as a reference.
 
+## Articles and Videos
+
+- [pjotrp/guix-notes](https://gitlab.com/pjotrp/guix-notes) - Notes on using and packaging with Guix.
+
 ## Channels
 
 - [guix-more](https://framagit.org/tyreunom/guix-more) - More packages, not yet accepted upstream or unacceptable.
