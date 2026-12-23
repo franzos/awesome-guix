@@ -87,7 +87,7 @@
 - [dariqq/guix-surface](https://codeberg.org/Dariqq/guix-surface) - Implementation of linux-surface for GNU Guix.
 - [ROCKTAKEY/roquix](https://github.com/ROCKTAKEY/roquix) - Roquix Guix channel.
 - [minkieyume/chiko-guix-channel](https://codeberg.org/minkieyume/chiko-guix-channel) - Minkie Chiko's Guix channel.
-- [Jonabron](https://github.com/librepup/jonabron) - Provides osu!lazer, Vicinae, Discord, and more.
+- [Jonabron](https://github.com/silrypboltec/jonabron) - Provides osu!lazer, Vicinae, Discord, and more.
 - [guix-eda](https://codeberg.org/fsi/guix-eda) - Electronic design automation, with pinned versions for specific purposes.
 - [guix-bitcoin](https://codeberg.org/trevarj/guix-bitcoin) - Bitcoin ecosystem: nodes, wallets, Lightning, indexers and block explorers.
 - [guix-astro](https://codeberg.org/vleugelcomplement/guix-astro) - Astrophysics-adjacent codes which are not yet included upstream.
