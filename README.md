@@ -123,7 +123,7 @@
 
 Substitutes (aka pre-built software) come from here:
 
-- [ci.guix.gnu.org](http://ci.guix.gnu.org/) - Official Cuirass build farm.
+- [ci.guix.gnu.org](https://ci.guix.gnu.org/) - Official Cuirass build farm.
 - [bordeaux.guix.gnu.org](https://bordeaux.guix.gnu.org/) - Official substitute server.
 - [berlin.guix.gnu.org](https://berlin.guix.gnu.org/) - Official substitute server.
 - [substitutes.nonguix.org](https://substitutes.nonguix.org/) - Substitutes for the nonguix channel.
