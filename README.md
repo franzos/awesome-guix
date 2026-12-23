@@ -82,7 +82,6 @@
 - [saayix](https://codeberg.org/look/saayix) - Personal channel for developing and sharing services and packages.
 - [radix](https://codeberg.org/anemofilia/radix) - Personal channel, which contains Free Software only.
 - [abbe](https://codeberg.org/group/guix-modules) - Many up-to-date Rust and Go apps built with custom nix-like build systems, and more.
-- [emacs-master](https://github.com/gs-101/emacs-master) - The latest Emacs from the master branch.
 - [guix-telegram-desktop](https://github.com/johnlepikhin/guix-telegram-desktop) - Latest version of telegram-desktop.
 - [asahi-guix/channel](https://codeberg.org/asahi-guix/channel) - Run the GNU operating system with the Asahi Linux kernel on Apple Silicon devices.
 - [dariqq/guix-surface](https://codeberg.org/Dariqq/guix-surface) - Implementation of linux-surface for GNU Guix.

@@ -13,6 +13,7 @@ Entries with no updates for 3+ years, or archived. Likely unmaintained, but ofte
 - [guix-chromium](https://gitlab.com/mbakke/guix-chromium) - Chromium packaging.
 - [quake-3](https://gitlab.com/guix-gaming-channels/quake-3) - Mod packages for Quake 3 Arena and Quake 3 Team Arena.
 - [flatwhatson/guix-channel](https://github.com/flatwhatson/guix-channel) - Flat's Guix channel.
+- [emacs-master](https://github.com/gs-101/emacs-master) - The latest Emacs from the master branch; archived.
 
 ## Config Examples
 
