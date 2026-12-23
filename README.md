@@ -125,7 +125,6 @@ Substitutes (aka pre-built software) come from here:
 
 - [ci.guix.gnu.org](https://ci.guix.gnu.org/) - Official Cuirass build farm.
 - [bordeaux.guix.gnu.org](https://bordeaux.guix.gnu.org/) - Official substitute server.
-- [berlin.guix.gnu.org](https://berlin.guix.gnu.org/) - Official substitute server.
 - [substitutes.nonguix.org](https://substitutes.nonguix.org/) - Substitutes for the nonguix channel.
 - [substitutes.guix.gofranz.com](https://substitutes.guix.gofranz.com/) - Substitutes for the PantherX channel.
 - [guix.tobias.gr](https://guix.tobias.gr/substitutes/) - Third-party substitute server.
