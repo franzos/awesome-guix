@@ -26,6 +26,7 @@
 - [Guix Help](https://guix.gnu.org/en/help/) - Videos, tutorials and where to ask.
 - [Guix Blog](https://guix.gnu.org/en/blog/) - Announcements, packaging guides and things like [Music Production on Guix System](https://guix.gnu.org/en/blog/2020/music-production-on-guix-system/).
 - [PantherX Wiki](https://wiki.pantherx.org/Table-of-contents/) - Guides for PantherX, most of which apply to Guix System.
+- [Guix-HPC Blog](https://hpc.guix.info/blog/) - Reproducible research and high-performance computing with Guix.
 
 ### Articles and Videos
 
