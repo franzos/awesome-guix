@@ -85,7 +85,6 @@
 - [guix-telegram-desktop](https://github.com/johnlepikhin/guix-telegram-desktop) - Latest version of telegram-desktop.
 - [asahi-guix/channel](https://codeberg.org/asahi-guix/channel) - Run the GNU operating system with the Asahi Linux kernel on Apple Silicon devices.
 - [dariqq/guix-surface](https://codeberg.org/Dariqq/guix-surface) - Implementation of linux-surface for GNU Guix.
-- [kolev/guix-channel](https://codeberg.org/kolev/guix-channel) - Chromebook audio configuration and SUPDUP.
 - [ROCKTAKEY/roquix](https://github.com/ROCKTAKEY/roquix) - Roquix Guix channel.
 - [minkieyume/chiko-guix-channel](https://codeberg.org/minkieyume/chiko-guix-channel) - Minkie Chiko's Guix channel.
 - [Jonabron](https://github.com/librepup/jonabron) - Provides osu!lazer, Vicinae, Discord, and more.
