@@ -49,6 +49,7 @@
 - [esquema](https://github.com/cristiancmoises/esquema) - Rootless, daemon-free container runtime written in Scheme, integrating with Guix and Shepherd.
 - [Guix Data Service](https://data.guix.gnu.org/) - Query packages, derivations and lint warnings for any revision of Guix.
 - [Guix QA](https://qa.guix.gnu.org/) - Build status of the team branches queued for merge into master.
+- [emacs-guix](https://codeberg.org/guix/emacs-guix) - Emacs interface for packages, profiles and generations.
 
 ## Channels
 
